@@ -1,0 +1,38 @@
+.sharePayments {
+  margin-top: 121px;
+
+  &__cards {
+    margin-top: 79px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 46px;
+    row-gap: 36px;
+    padding-bottom: 60px;
+  }
+
+  &__card {
+    padding: 30px 48px 30px 30px;
+    line-height: 129% !important;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 7px 10px 50px 0 rgba(232, 226, 240, 1);
+    position: relative;
+
+    &:nth-child(2n-1) {
+      position: relative;
+      top: 60px;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 5px;
+      background: linear-gradient(150.72deg, #00B5D0 3.87%, #5C0E62 110.68%);
+      border-radius: 10px 0 0 10px;
+    }
+  }
+
+}

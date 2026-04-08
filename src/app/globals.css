@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@import 'tailwindcss/utilities';
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('/fonts/ProximaNovaRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('/fonts/ProximaNovaBold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('/fonts/ProximaNovaExtrabold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('/fonts/ProximaNovaBlack.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --body-bg: rgba(247, 243, 250, 1);
+  --light-orange: #DF6951FF;
+  --light-yellow: rgba(255, 188, 81, 1);
+  --dark-gray: rgba(92, 94, 110, 1);
+  --light-blue: rgba(121, 138, 201, 1);
+  --light-gray: rgba(117, 111, 111, 1);
+  --extra-light-gray: rgba(133, 120, 133, 1);
+  --light-violet: #5C0E62;
+  --light-red: rgba(226, 52, 52, 1);
+}
+
+@layer utilities {
+  /* Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .no-scrollbar::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+  
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover,
+  textarea:-webkit-autofill:focus,
+  select:-webkit-autofill,
+  select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus {
+    border: 1px solid #212121;
+    -webkit-text-fill-color: #212121;
+    -webkit-box-shadow: 0 0 0 1000px #fff inset;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+  
+  input[type='search']::-webkit-search-decoration,
+  input[type='search']::-webkit-search-cancel-button,
+  input[type='search']::-webkit-search-results-button,
+  input[type='search']::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+  }
+}
+
+@layer components {
+  .content-container {
+    @apply mx-auto w-full max-w-[1200px] px-[18px];
+  }
+  
+  .content-large-container {
+    @apply mx-auto w-full max-w-[1350px] pl-[18px];
+  }
+  
+  .content-big-container {
+    @apply mx-auto w-full max-w-[1293px] pl-[52px] pr-[18px];
+  }
+  
+  .text-base-regular {
+    @apply text-[16px] font-normal tracking-normal leading-[100%];
+  }
+  
+  .text-base-bold {
+    @apply text-[16px] font-bold tracking-normal leading-[100%];
+  }
+  
+  .text-large-bold {
+    @apply text-[22px] font-bold tracking-[4%] leading-[129%];
+  }
+  
+  .text-superlarge-extrabold {
+    @apply text-[37px] font-extrabold tracking-[4%] leading-[129%];
+  }
+}
+
+@theme {
+  --breakpoint-mobile: 479px;
+  --breakpoint-laptop: 1439px;
+  --breakpoint-tablet: 1023px;
+  --breakpoint-mini-tablet: 769px;
+  --color-light-orange: var(--light-orange);
+  --color-light-yellow: var(--light-yellow);
+  --color-dark-gray: var(--dark-gray);
+  --color-light-blue: var(--light-blue);
+  --color-light-gray: var(--light-gray);
+  --color-light-violet: var(--light-violet);
+  --color-extra-light-gray: var(--extra-light-gray);
+  --color-light-red: var(--light-red);
+  --font-proxima-nova: 'Proxima Nova', sans-serif;
+}
+body {
+  font-family: var(--font-proxima-nova), sans-serif;
+  background-color: var(--body-bg);
+  background-image: url('/icons/background.svg'), url('/icons/secondBackground.svg');
+  background-repeat: no-repeat, no-repeat;
+  background-position: top 0 left 0, top -80% right 0;
+  background-size: cover, 100%;
+}
+
+button {
+  transition: scale 0.3s ease-in-out;
+  
+  &:hover {
+    scale: 1.06;
+  }
+}
+
+

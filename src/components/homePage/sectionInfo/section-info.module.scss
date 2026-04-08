@@ -1,0 +1,19 @@
+.sectionInfo {
+  &__blob {
+    position: absolute;
+    top: -40px;
+    left: -45px;
+    z-index: -1;
+  }
+
+  &__link {
+    margin-top: 16px;
+    color: var(--light-violet);
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 100%;
+    display: flex;
+    gap: 13px;
+    align-items: center;
+  }
+}

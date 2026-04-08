@@ -1,0 +1,80 @@
+.testimonials {
+  background-image: url("/icons/gradientBackground.svg");
+  background-repeat: no-repeat;
+  background-size: cover, 100%;
+  background-position: top 0 left 0;
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: 0;
+    height: 100%;
+    aspect-ratio: 161/964;
+    background-image: url("/icons/bgEllipses.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: 0;
+    height: 100%;
+    aspect-ratio: 161/964;
+    background-image: url("/icons/bgEllipses.svg");
+    transform: rotateY(-180deg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+  }
+}
+
+.testimonial {
+  &__title {
+    margin-top: 11px;
+    font-size: 21px;
+    font-weight: 900;
+    line-height: 129%;
+    letter-spacing: 7.5%;
+    color: var(--light-yellow);
+    text-align: center;
+  }
+
+  &__subTitle {
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 129%;
+    letter-spacing: 4%;
+    color: var(--light-yellow);
+    text-align: center;
+  }
+
+  &__banner {
+    transform: translateY(50%);
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    align-items: center;
+    border-radius: 10px;
+    gap: 71px;
+    margin: 76px 0 0 0;
+    padding: 66px 0;
+  }
+
+  &__button {
+    background: var(--light-yellow);
+    border-radius: 4px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 17px 60px;
+    box-shadow: 0 12px 20px rgba(255, 188, 81, 0.45);
+  }
+}

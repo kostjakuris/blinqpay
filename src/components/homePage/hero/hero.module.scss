@@ -1,0 +1,27 @@
+.hero {
+  position: relative;
+  color: white;
+  width: 100%;
+
+  &__title {
+    font-size: 55px;
+    line-height: 125%;
+    font-weight: 800;
+    letter-spacing: 0;
+  }
+
+  &__text {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    margin-top: 18px;
+  }
+  &__button {
+    margin-top: 38px;
+    background: var(--light-blue);
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 14px 60px;
+    border: 1px solid rgba(171, 163, 163, 0.2)
+  }
+}

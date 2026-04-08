@@ -1,0 +1,37 @@
+.header {
+  color: white;
+
+  &__nav_items {
+    &:hover {
+      color: var(--light-yellow);
+    }
+    cursor: pointer;
+    @media screen and (max-width: 1023px) {
+      font-size: 15px;
+    }
+    @media screen and (max-width: 479px) {
+      font-size: 13px;
+    }
+  }
+
+  &__signUp_button {
+    box-shadow: 0 -3px 18px 0 rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    border-radius: 25px;
+    margin-left: 10px;
+    padding: 12px 40px;
+    background-color: var(--light-yellow);
+    @media screen and (max-width: 1023px) {
+      font-size: 15px;
+    }
+    @media screen and (max-width: 479px) {
+      font-size: 13px;
+    }
+  }
+}
+
+//.background {
+//  background-image: url("/icons/gradientBackground.svg");
+//  background-repeat: no-repeat;
+//  background-size: contain;
+//}
